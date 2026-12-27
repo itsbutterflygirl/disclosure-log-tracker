@@ -1,4 +1,19 @@
-# disclosure-log-tracker 🦋
+<div align="center">
+
+# 📋 disclosure-log-tracker 🦋
+
+### Track responsible-disclosure reports with credit and payment kept separate.
+
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-e63b7a?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-5_tests_passing-2dd4ee?style=flat-square)
+![Dependencies](https://img.shields.io/badge/Dependencies-Zero-7a3be6?style=flat-square)
+
+**By [Himanshu Kumari](https://itsbutterflygirl.github.io)** · Ethical Hacker · [GitHub](https://github.com/itsbutterflygirl) · [Credits & Reviews](https://itsbutterflygirl.github.io/credits.html)
+
+</div>
+
+---
 
 A tiny CLI + JSON log for tracking responsible-disclosure reports: site, bug, severity, dates, vendor reply, **credit and payment tracked separately** — because they are different outcomes and one does not imply the other.
 
@@ -38,4 +53,13 @@ Keep your real log private — it contains unpublished findings. Publish only co
 python3 -m pytest tests/ -q
 ```
 
-By [Himanshu Kumari](https://itsbutterflygirl.github.io) — cybersecurity researcher.
+---
+
+<div align="center">
+
+Built by [**Himanshu Kumari 🦋**](https://itsbutterflygirl.github.io) — ethical hacker & cybersecurity researcher.
+Authorized testing only · Proof, not promises.
+
+[🌐 Portfolio](https://itsbutterflygirl.github.io) · [🏆 Credits & Reviews](https://itsbutterflygirl.github.io/credits.html) · [⭐ Work With Me](https://github.com/itsbutterflygirl/itsbutterflygirl/issues/1)
+
+</div>
